@@ -1,18 +1,19 @@
 # ttui - Development Plan
 
 ## Phase 1: Foundation (Current)
+- [x] Follow Go best practices (move entry point to `cmd/ttui/main.go`)
 - [x] Create project structure
 - [x] Securely store Telegram API credentials (`.env`)
 - [x] Initialize Go module and dependencies (`gotd`, `bubbletea`)
 - [x] Basic MTProto connection test
 
 ## Phase 2: Authentication & Session
-- [ ] Implement File-based Session Storage (avoid re-logins)
-- [ ] Create Interactive Login Flow:
-    - [ ] Phone number input
-    - [ ] SMS/Telegram code input
-    - [ ] 2FA Password support (if enabled)
-- [ ] `self` command to verify identity
+- [x] Implement File-based Session Storage (avoid re-logins)
+- [x] Create Interactive Login Flow:
+    - [x] Phone number input
+    - [x] SMS/Telegram code input
+    - [x] 2FA Password support (if enabled)
+- [x] `self` command to verify identity
 
 ## Phase 3: Core TUI (The Messenger)
 - [ ] Initialize Bubble Tea `Model` and `Update` loop
