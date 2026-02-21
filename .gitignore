@@ -1,0 +1,18 @@
+# Binaries
+ttui
+ttui_bin
+ttui_debug
+
+# Env
+.env
+
+# Dependencies
+vendor/
+
+# OS/IDEs
+.DS_Store
+.idea/
+.vscode/
+
+# Sessions (User data)
+session.json

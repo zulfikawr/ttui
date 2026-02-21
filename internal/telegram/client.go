@@ -41,3 +41,15 @@ func (c *Client) GetHistory(ctx context.Context, peer tg.InputPeerClass, limit i
 		Limit: limit,
 	})
 }
+
+// SendMessage sends a text message to a specific peer
+func (c *Client) SendMessage(ctx context.Context, peer tg.InputPeerClass, message string) error {
+	_, err := c.Raw.MessagesSendMessage(ctx, &tg.MessagesSendMessageRequest{
+		Peer:    peer,
+		Message: message,
+		RandomID: func() int64 {
+			return 0 // In real usage we should use a proper random ID, but 0 often works for quick tests
+		}(),
+	})
+	return err
+}

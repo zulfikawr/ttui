@@ -19,7 +19,7 @@
 - [x] Initialize Bubble Tea `Model` and `Update` loop
 - [x] **Sidebar:** Fetch and display Chat/Dialog list (Responsive & Themed)
 - [x] **Navigation:** Sidebar scrolling and selection
-- [ ] **Main View:** Fetch and display Message History for selected chat
+- [x] **Main View:** Fetch and display Message History for selected chat
 - [ ] **Input:** Basic text message sending
 - [ ] Real-time updates (handling incoming MTProto events)
 
